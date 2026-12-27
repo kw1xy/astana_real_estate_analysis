@@ -16,7 +16,7 @@ This repository contains an exploratory data analysis (EDA) of the Astana real e
 
 ![Correlation Heatmap](images/heatmap.png)
 
-3. **Geographical Significance:** To prove that district-level price differences weren't just statistical noise, I conducted an ANOVA test. The resulting P-value of $9.53 \cdot 10^{-101}$ mathematically confirms a strict statistical significance in district pricing dynamics.
+3. **Geographical Significance:** To prove that district-level price differences weren't just statistical noise, I conducted an ANOVA test. The resulting P-value of $4.49 \cdot 10^{-206}$ mathematically confirms a strict statistical significance in district pricing dynamics.
 
 4. **Shrinking Living Spaces:** Properties built between 2000 and 2015 offer significantly more space, averaging 85 sq.m. Modern new builds are noticeably smaller, averaging 66 sq.m.
 
@@ -27,7 +27,7 @@ This repository contains an exploratory data analysis (EDA) of the Astana real e
 * **SQL Execution Logic:** While segmenting data by construction year, utilizing a column alias within a `GROUP BY` clause resulted in execution errors. I refactored the query by duplicating the `CASE WHEN` logic directly into the grouping function to ensure stability.
 * **Data Janitoring:** During the Interquartile Range (IQR) calculation, I identified hidden duplicate listings. This highlighted the necessity of implementing a strict deduplication pipeline as a primary step in future projects.
 
-**Dataset:** ~3,200 real estate listings in Astana  
+**Dataset:** ~3,970 real estate listings in Astana  
 **Source:** [Kaggle — Astana Real Estate Dataset](https://www.kaggle.com/datasets/turarr/astana-real-estate-dataset)
 
 ---
@@ -52,7 +52,7 @@ This repository contains an exploratory data analysis (EDA) of the Astana real e
 
 ![Тепловая матрица корреляций](images/heatmap.png)
 
-3. **Район — это не просто название.** Я написал тест ANOVA, и он выдал P-value уровня $9.53 \cdot 10^{-101}$. Это математически доказывает, что цены в районах реально разные, и это не статистическая случайность.
+3. **Район — это не просто название.** Я написал тест ANOVA, и он выдал P-value уровня $4.49 \cdot 10^{-206}$. Это математически доказывает, что цены в районах реально разные, и это не статистическая случайность.
 
 4. **Площади уменьшаются.** Квартиры, построенные в 2000-2015 годах, в среднем на 20 квадратов больше (85 кв.м), чем современные новостройки (66 кв.м).
 
@@ -64,5 +64,5 @@ This repository contains an exploratory data analysis (EDA) of the Astana real e
 * **Грязные данные:** При расчете межквартильного размаха (IQR) я заметил, что в базе есть явные дубликаты лотов. В будущем для таких проектов нужно добавлять этап строгой дедупликации перед анализом.
 
 
-**Данные:** ~3200 объявлений о продаже квартир в Астане  
+**Данные:** ~3970 объявлений о продаже квартир в Астане  
 Источник: [Kaggle — Astana Real Estate Dataset](https://www.kaggle.com/datasets/turarr/astana-real-estate-dataset)
